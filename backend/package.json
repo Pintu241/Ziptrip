@@ -1,0 +1,16 @@
+{
+  "name": "ziptrip-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Ziptrip todos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.2",
+    "dotenv": "^16.4.1",
+    "express": "^4.21.2",
+    "mongodb": "^6.8.0"
+  }
+}
